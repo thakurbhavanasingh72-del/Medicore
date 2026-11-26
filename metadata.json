@@ -1,0 +1,8 @@
+{
+  "name": "MediCore – Smart Hospital Management System",
+  "description": "Production-grade hospital management platform with role-based access, clinical workflows, pharmacy inventory, bed management, billing PDF invoices, laboratory tracking, emergency coordination, QR patient identification, and Gemini AI hospital assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
